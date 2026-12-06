@@ -1,0 +1,301 @@
+{
+  "dataset_path": "C:\\Users\\Ashiga Farsana N\\Desktop\\Credit_Card_Fraud_Detection\\data\\raw\\creditcard.csv",
+  "raw_summary": {
+    "rows": 284807,
+    "columns": 31,
+    "missing_values": 0,
+    "negative_amounts": 0,
+    "invalid_classes": 0,
+    "duplicate_rows": 1081,
+    "duplicate_genuine": 1062,
+    "duplicate_fraud": 19
+  },
+  "clean_summary": {
+    "rows": 283726,
+    "genuine_count": 283253,
+    "fraud_count": 473,
+    "fraud_percentage": 0.1667,
+    "imbalance_ratio": 598.84
+  },
+  "amount_by_class": {
+    "genuine": {
+      "count": 283253,
+      "min": 0.0,
+      "p25": 5.67,
+      "median": 22.0,
+      "mean": 88.41,
+      "p75": 77.46,
+      "p95": 365.0,
+      "max": 25691.16
+    },
+    "fraud": {
+      "count": 473,
+      "min": 0.0,
+      "p25": 1.0,
+      "median": 9.82,
+      "mean": 123.87,
+      "p75": 105.89,
+      "p95": 655.82,
+      "max": 2125.87
+    }
+  },
+  "amount_buckets": [
+    {
+      "range": "0-10",
+      "total": 99821,
+      "genuine": 99583,
+      "fraud": 238,
+      "fraud_rate_pct": 0.2384
+    },
+    {
+      "range": "10-50",
+      "total": 90327,
+      "genuine": 90272,
+      "fraud": 55,
+      "fraud_rate_pct": 0.0609
+    },
+    {
+      "range": "50-200",
+      "total": 64808,
+      "genuine": 64710,
+      "fraud": 98,
+      "fraud_rate_pct": 0.1512
+    },
+    {
+      "range": "200-1000",
+      "total": 25835,
+      "genuine": 25762,
+      "fraud": 73,
+      "fraud_rate_pct": 0.2826
+    },
+    {
+      "range": "1000+",
+      "total": 2935,
+      "genuine": 2926,
+      "fraud": 9,
+      "fraud_rate_pct": 0.3066
+    }
+  ],
+  "hourly_distribution": [
+    {
+      "hour": 0,
+      "total": 7647,
+      "genuine": 7641,
+      "fraud": 6,
+      "fraud_rate_pct": 0.0785
+    },
+    {
+      "hour": 1,
+      "total": 4208,
+      "genuine": 4198,
+      "fraud": 10,
+      "fraud_rate_pct": 0.2376
+    },
+    {
+      "hour": 2,
+      "total": 3308,
+      "genuine": 3260,
+      "fraud": 48,
+      "fraud_rate_pct": 1.451
+    },
+    {
+      "hour": 3,
+      "total": 3487,
+      "genuine": 3470,
+      "fraud": 17,
+      "fraud_rate_pct": 0.4875
+    },
+    {
+      "hour": 4,
+      "total": 2204,
+      "genuine": 2181,
+      "fraud": 23,
+      "fraud_rate_pct": 1.0436
+    },
+    {
+      "hour": 5,
+      "total": 2988,
+      "genuine": 2977,
+      "fraud": 11,
+      "fraud_rate_pct": 0.3681
+    },
+    {
+      "hour": 6,
+      "total": 4082,
+      "genuine": 4073,
+      "fraud": 9,
+      "fraud_rate_pct": 0.2205
+    },
+    {
+      "hour": 7,
+      "total": 7233,
+      "genuine": 7210,
+      "fraud": 23,
+      "fraud_rate_pct": 0.318
+    },
+    {
+      "hour": 8,
+      "total": 10232,
+      "genuine": 10223,
+      "fraud": 9,
+      "fraud_rate_pct": 0.088
+    },
+    {
+      "hour": 9,
+      "total": 15767,
+      "genuine": 15751,
+      "fraud": 16,
+      "fraud_rate_pct": 0.1015
+    },
+    {
+      "hour": 10,
+      "total": 16548,
+      "genuine": 16540,
+      "fraud": 8,
+      "fraud_rate_pct": 0.0483
+    },
+    {
+      "hour": 11,
+      "total": 16781,
+      "genuine": 16728,
+      "fraud": 53,
+      "fraud_rate_pct": 0.3158
+    },
+    {
+      "hour": 12,
+      "total": 15378,
+      "genuine": 15361,
+      "fraud": 17,
+      "fraud_rate_pct": 0.1105
+    },
+    {
+      "hour": 13,
+      "total": 15323,
+      "genuine": 15306,
+      "fraud": 17,
+      "fraud_rate_pct": 0.1109
+    },
+    {
+      "hour": 14,
+      "total": 16520,
+      "genuine": 16497,
+      "fraud": 23,
+      "fraud_rate_pct": 0.1392
+    },
+    {
+      "hour": 15,
+      "total": 16374,
+      "genuine": 16348,
+      "fraud": 26,
+      "fraud_rate_pct": 0.1588
+    },
+    {
+      "hour": 16,
+      "total": 16396,
+      "genuine": 16374,
+      "fraud": 22,
+      "fraud_rate_pct": 0.1342
+    },
+    {
+      "hour": 17,
+      "total": 16130,
+      "genuine": 16102,
+      "fraud": 28,
+      "fraud_rate_pct": 0.1736
+    },
+    {
+      "hour": 18,
+      "total": 16959,
+      "genuine": 16931,
+      "fraud": 28,
+      "fraud_rate_pct": 0.1651
+    },
+    {
+      "hour": 19,
+      "total": 15566,
+      "genuine": 15547,
+      "fraud": 19,
+      "fraud_rate_pct": 0.1221
+    },
+    {
+      "hour": 20,
+      "total": 16705,
+      "genuine": 16687,
+      "fraud": 18,
+      "fraud_rate_pct": 0.1078
+    },
+    {
+      "hour": 21,
+      "total": 17629,
+      "genuine": 17613,
+      "fraud": 16,
+      "fraud_rate_pct": 0.0908
+    },
+    {
+      "hour": 22,
+      "total": 15378,
+      "genuine": 15369,
+      "fraud": 9,
+      "fraud_rate_pct": 0.0585
+    },
+    {
+      "hour": 23,
+      "total": 10883,
+      "genuine": 10866,
+      "fraud": 17,
+      "fraud_rate_pct": 0.1562
+    }
+  ],
+  "top_feature_correlations": [
+    {
+      "feature": "V17",
+      "correlation": -0.3135,
+      "abs_correlation": 0.3135
+    },
+    {
+      "feature": "V14",
+      "correlation": -0.2934,
+      "abs_correlation": 0.2934
+    },
+    {
+      "feature": "V12",
+      "correlation": -0.2507,
+      "abs_correlation": 0.2507
+    },
+    {
+      "feature": "V10",
+      "correlation": -0.207,
+      "abs_correlation": 0.207
+    },
+    {
+      "feature": "V16",
+      "correlation": -0.1872,
+      "abs_correlation": 0.1872
+    },
+    {
+      "feature": "V3",
+      "correlation": -0.1823,
+      "abs_correlation": 0.1823
+    },
+    {
+      "feature": "V7",
+      "correlation": -0.1723,
+      "abs_correlation": 0.1723
+    },
+    {
+      "feature": "V11",
+      "correlation": 0.1491,
+      "abs_correlation": 0.1491
+    },
+    {
+      "feature": "V4",
+      "correlation": 0.1293,
+      "abs_correlation": 0.1293
+    },
+    {
+      "feature": "V18",
+      "correlation": -0.1053,
+      "abs_correlation": 0.1053
+    }
+  ]
+}

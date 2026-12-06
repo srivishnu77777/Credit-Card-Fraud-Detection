@@ -1,0 +1,37 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Environment variables & secrets (NEVER commit real keys)
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# Large dataset & generated ML binaries (optional: keep artifacts local if large)
+data/*.csv
+data/**/*.csv
+data/*.zip
+data/**/*.zip
+ml/artifacts/*.joblib
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+*.log
+npm-debug.log*
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
